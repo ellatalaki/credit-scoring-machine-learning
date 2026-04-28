@@ -6,7 +6,7 @@ Prédiction du risque de défaut de crédit — XGBoost, Random Forest, Credit S
 Analyse complète de la prédiction du risque de défaut de crédit et mise en place 
 d'un système de credit scoring.
 
-**Université de Lorraine — Master 1 Économie Appliquée — Janvier 2026**
+**Université de Lorraine — Master 2 Expertise statistique pour l'économie et la finance — Janvier 2026**
 
 ## Contexte
 
